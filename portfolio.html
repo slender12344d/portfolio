@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slender Designer Portfólio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== MENU ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(6px);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ffcc;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      text-align: center;
+      padding: 120px 20px 60px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      animation: fadeIn 1.5s ease;
+    }
+
+    header p {
+      color: #aaa;
+      margin-top: 10px;
+      animation: fadeIn 2s ease;
+    }
+
+    /* ===== PORTFÓLIO ===== */
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.4s, box-shadow 0.4s;
+      cursor: pointer;
+    }
+
+    .portfolio img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00ffcc55;
+    }
+
+    /* ===== SEÇÕES ===== */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    section h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #00ffcc;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      color: #888;
+    }
+
+    /* ===== ANIMAÇÕES ===== */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MENU -->
+  <nav>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Minhas Artes</h1>
+    <p>Transformo ideias em criações visuais</p>
+  </header>
+
+  <!-- PORTFÓLIO -->
+  <section id="portfolio" class="portfolio">
+    <img src="https://media.discordapp.net/attachments/1331385352946188420/1413185817131614300/portfolio.png?ex=68bb035a&is=68b9b1da&hm=6d8b1539a32788d41ce9d35c1293f9a49d06de7e6d0d5f0fe7b7aefe418d0afc&=&format=webp&quality=lossless&width=693&height=693" alt="Arte 1">
+    <img src="https://media.discordapp.net/attachments/1331385352946188420/1413185815571595497/portfolio_4.png?ex=68bb035a&is=68b9b1da&hm=ebb5eb57e7bec8fd3c01ac56b5bd3fa0c046ce8a68df725421ffcf1bb261590e&=&format=webp&quality=lossless&width=693&height=693" alt="Arte 2">
+    <img src="https://media.discordapp.net/attachments/1331385352946188420/1413185816750194818/portfolio_7.png?ex=68bb035a&is=68b9b1da&hm=c857f0a1cecc7aac97d9ddfcdf4df262e9a89733d1fa975018b8c5a93a486b07&=&format=webp&quality=lossless&width=693&height=693" alt="Arte 3">
+    <img src="https://media.discordapp.net/attachments/1331385352946188420/1413185816343216128/portfolio_6.png?ex=68bb035a&is=68b9b1da&hm=d77f41e389bb153ed125b4111b31032e241649d8616f33040586df3be00f7a33&=&format=webp&quality=lossless&width=693&height=693" alt="Arte 4">
+    <img src="https://media.discordapp.net/attachments/1331385352946188420/1413185815193976832/portfolio_3.png?ex=68bb035a&is=68b9b1da&hm=2515fd952fc679e91e40abc359b97ff869a10e199560ecd44dea84733c8f4b2a&=&format=webp&quality=lossless&width=883&height=693"alt="Arte 5">
+    <img src="https://media.discordapp.net/attachments/1331385352946188420/1413185816007540849/portfolio_5.png?ex=68bb035a&is=68b9b1da&hm=7801d1e2028d48e6c85d8767ab809af2699799c79752a699877e219aa931c010&=&format=webp&quality=lossless&width=1039&height=693"alt="Arte 6">
+  </section> 
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou artista digital apaixonado por design e ilustração.<br>
+       Trabalho com criação de logos, artes 2D/3D e muito mais.</p>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>📩 email@exemplo.com</p>
+    <p>📱 Instagram: @meuperfil</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 - Meu Portfólio</p>
+  </footer>
+
+</body>
+</html>
